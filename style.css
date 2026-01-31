@@ -1,0 +1,1020 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --nav-hover-color: #ffc800;
+    --btn-color: #00b4d8;
+    --main-color: #0c2e4d;
+}
+
+.nav {
+    width: 100%;
+    height: 60px;
+    background-color: var(--main-color);
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    box-shadow: 0 4px 40px -8px rgb(2, 194, 194);
+    background-size: contain;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.logo a {
+    text-decoration: none;
+}
+
+.nav-items {
+    display: flex;
+    gap: 29px;
+}
+
+.nav-items a {
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: normal;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+.nav-items a:hover {
+    text-decoration: underline;
+    color: var(--nav-hover-color);
+}
+
+.icons {
+    display: flex;
+    gap: 29px;
+    cursor: pointer;
+}
+
+.hero {
+    width: 100%;
+    height: 90vh;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.527)), url(images/hero\ img1.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.5s ease;
+}
+
+.hero .hgroup {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.hgroup h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: var(--nav-hover-color);
+}
+
+.hgroup p {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    color: whitesmoke;
+    word-spacing: 5px;
+}
+
+.hgroup button {
+    background-color: var(--nav-hover-color);
+    padding: 6px 12px;
+    font-size: small;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: oblique;
+    font-weight: normal;
+    cursor: pointer;
+    color: black;
+    border: 1px solid #ffc800;
+    border-radius: 5px;
+    width: 100px;
+
+
+}
+
+.parentofcards {
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 15px;
+    padding: 6px 10px;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.heading h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: black;
+    font-style: italic;
+    border: 1px solid gray;
+    border-top-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    padding: 10px 12px;
+
+
+}
+
+.card {
+    width: 250px;
+    height: max-content;
+    border: 1px solid gray;
+    border-radius: 16px;
+    padding: 10px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    border-radius: 16px;
+}
+
+.card h5 {
+    font-size: 20px;
+    font-weight: 200;
+    line-height: 39px;
+}
+
+.card h6 {
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 100;
+    color: gray;
+    text-decoration: line-through;
+}
+
+.card p {
+    font-size: small;
+    font-weight: 200;
+    font-style: oblique;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.card a {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: oblique;
+    font-weight: bold;
+    font-size: 18px;
+    text-decoration: none;
+    color: black;
+
+
+}
+
+.btngroup {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.btngroup button {
+    font-size: smaller;
+    font-weight: normal;
+    font-style: oblique;
+    background-color: var(--main-color);
+    border: 1px solid var(--main-color);
+    border-radius: 50px;
+    padding: 6px 12px;
+    color: whitesmoke;
+    cursor: pointer;
+}
+
+.sale {
+    width: 40px;
+    height: 40px;
+    background-color: var(--nav-hover-color);
+    border-radius: 50%;
+    position: absolute;
+    right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sale p {
+    font-style: oblique;
+    font-weight: normal;
+    font-size: smaller;
+    text-align: center;
+    color: black;
+}
+
+.new {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--btn-color);
+    position: absolute;
+    right: 10px;
+    top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.new span {
+    font-style: oblique;
+    font-weight: bold;
+    font-size: smaller;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+.signup {
+    width: 100%;
+    height: max-content;
+    background-color: #ededed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.divleft {
+    width: 60%;
+    height: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.input {
+    width: 90%;
+    height: 90%;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.newsletter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.newsletter p {
+    font-size: 14px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 200;
+
+}
+
+.newsletter p+p {
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.input input {
+    width: 60%;
+    height: 70%;
+    padding: 6px 12px;
+    border: 1px solid white;
+    transition: 0.5s ease;
+}
+
+.input input:focus {
+    background-color: var(--main-color);
+    color: #ffff;
+}
+
+.input button {
+    height: 70%;
+    padding: 6px 12px;
+    font-size: small;
+    font-weight: normal;
+    cursor: pointer;
+    color: whitesmoke;
+    border: 1px solid black;
+    width: 20%;
+    background-color: black;
+    color: #ffff;
+    transition: 0.5s ease;
+}
+
+.input button:hover {
+    background-color: var(--nav-hover-color);
+    border: 1px solid #ffc800;
+    color: #ffff;
+}
+
+.divright {
+    width: 40%;
+    height: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.fonts {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer {
+    width: 100%;
+    height: max-content;
+    background: black;
+    padding-top: 35px;
+    padding-bottom: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.child1 {
+    width: 25%;
+    height: max-content;
+    display: flex;
+    flex-direction: column;
+    margin: 15px;
+
+}
+
+.footercontent {
+
+    padding: 15px;
+}
+
+.footercontent p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: whitesmoke;
+}
+
+.details {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.details p {
+    font-size: smaller;
+    color: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+.number {
+    margin-top: 5px;
+    padding: 15px;
+    color: whitesmoke;
+    display: flex;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.mail {
+    margin-top: 5px;
+    padding: 15px;
+    color: whitesmoke;
+    font: smaller;
+    font-style: normal;
+    display: flex;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.child2 {
+    width: 25%;
+    height: max-content;
+    margin: 15px;
+}
+
+.child2 h4 {
+    color: whitesmoke;
+    padding: 10px 12px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: left;
+    margin: 15px;
+    font-size: 14px;
+}
+
+.child2 ul {
+    list-style-type: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: 100;
+    padding-left: 10px;
+    color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+}
+
+.child3 {
+    width: 25%;
+    height: max-content;
+    margin: 15px;
+}
+
+.child3 h4 {
+    color: whitesmoke;
+    padding: 10px 12px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 14px;
+    text-align: left;
+    margin: 15px;
+}
+
+.child3 ul {
+    list-style-type: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: 100;
+    padding-left: 10px;
+    color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.child4 {
+    width: 25%;
+    height: max-content;
+    margin: 15px;
+}
+
+.child4 h4 {
+    color: whitesmoke;
+    padding: 10px 12px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 14px;
+    text-align: left;
+    margin: 15px;
+}
+
+.child4 ul {
+    list-style-type: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: 100;
+    padding-left: 10px;
+    color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.copyright {
+    width: 100%;
+    height: 30px;
+    background: var(--main-color);
+    padding: 15px 18px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.copyright div {
+    color: #ffff;
+    padding: 0px 15px;
+    font-size: small;
+}
+
+/* home page done */
+.aboutus {
+    width: 100%;
+    height: 70vh;
+    background-color: #F5F5DC;
+    display: flex;
+    transition: 0.5s ease;
+}
+
+.cam-img {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cam-img img {
+    width: 60%;
+    height: 60%;
+    object-fit: cover;
+    border: 1px solid white;
+    border-radius: 2px;
+
+}
+
+.para {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.para .material {
+    width: 80%;
+    height: 80%;
+    padding: 39px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.material h2 {
+    text-align: left;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: black;
+    font-style: oblique;
+    cursor: pointer;
+}
+
+.material p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: oblique;
+    word-spacing: 5px;
+    line-height: 1.6;
+    font-size: 12px;
+    font-weight: 200;
+    text-align: left;
+    color: black;
+}
+
+.parentofourjourney {
+    width: 100%;
+    height: 70vh;
+    background-color: #F5F5DC;
+    display: flex;
+}
+
+.parentofoffer {
+    width: 100%;
+    height: 70vh;
+    background-color: #F5F5DC;
+    display: flex;
+}
+
+.parentofmission {
+    width: 100%;
+    height: 70vh;
+    background-color: #F5F5DC;
+    display: flex;
+}
+
+.parentofchoose {
+    width: 100%;
+    height: 70vh;
+    background-color: #F5F5DC;
+    display: flex;
+}
+
+.parentofcommitment {
+    width: 100%;
+    height: 70vh;
+    background-color: #F5F5DC;
+    display: flex;
+}
+
+.parentofahead {
+    width: 100%;
+    height: 70vh;
+    background-color: #F5F5DC;
+    display: flex;
+}
+
+/* about page done */
+.parentofcontact {
+    width: 100%;
+    height: 90vh;
+    background-color: #F5F5DC;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.5s ease;
+}
+
+.leftside {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.rightside {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.contactus {
+    width: 70%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+}
+
+.contactus h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: oblique;
+    text-align: left;
+    color: black;
+    cursor: pointer;
+}
+
+.contactus p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: smaller;
+    font-weight: 200;
+    text-align: left;
+    color: black;
+}
+
+.contactus input {
+    border: 1px solid gray;
+    padding: 12px 14px;
+    background-color: transparent;
+    width: 90%;
+    color: black;
+}
+
+.contactus textarea {
+    color: black;
+    background-color: transparent;
+    border: 1px solid gray;
+    padding: 12px 14px;
+}
+
+.contactus button {
+    background-color: black;
+    padding: 6px 12px;
+    font-size: small;
+    font-weight: normal;
+    cursor: pointer;
+    color: whitesmoke;
+    border: 1px solid black;
+    width: 25%;
+
+}
+
+.form {
+    width: 70%;
+    height: 70%;
+    padding: 15px;
+    margin-top: 7px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form h6 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: oblique;
+    text-align: left;
+    color: black;
+    cursor: pointer;
+}
+
+.form p {
+    font-size: small;
+    font-weight: 100;
+    text-align: left;
+    color: black;
+
+}
+
+.fa-solid {
+    text-indent: -10px;
+}
+
+.fa-brands {
+    text-align: center;
+}
+
+/* contact page done */
+/* detail pages */
+.parentofdp {
+    width: 100%;
+    height: 100vh;
+    background-color: #ededed;
+    display: flex;
+    transition: 0.5s ease;
+}
+
+.imgside {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cardimg {
+    width: 80%;
+    height: 80%;
+}
+
+.cardimg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 1px solid white;
+    border-radius: 12px;
+    transition: 0.5s ease;
+    cursor: zoom-in;
+}
+
+.cardimg img:hover {
+    transform: scale(1.2);
+}
+
+.detailside {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.content {
+    width: 80%;
+    height: 80%;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.content h2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-style: oblique;
+}
+
+.pricestar {
+    display: flex;
+    gap: 110px;
+}
+
+.content .star {
+    font-size: x-small;
+    color: var(--nav-hover-color)
+}
+
+.pricestar .dpprice {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--nav-hover-color);
+    text-indent: 30px;
+}
+
+.content p {
+    font-size: 14px;
+    font-weight: 200;
+    color: gray;
+    text-decoration: line-through;
+    text-indent: 30px;
+}
+
+.content ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.content ul li {
+    color: black;
+    list-style-type: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: 100;
+}
+
+.buttons .btn1 {
+    background-color: black;
+    padding: 12px 14px;
+    font-size: small;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: oblique;
+    font-weight: normal;
+    cursor: pointer;
+    color: #ffff;
+    border: 1px solid black;
+    border-radius: 2px;
+    width: 100%;
+}
+
+.buttons .btn2 {
+    background-color: var(--nav-hover-color);
+    padding: 12px 14px;
+    font-size: small;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: oblique;
+    font-weight: normal;
+    cursor: pointer;
+    color: var(--main-color);
+    border: 1px solid var(--nav-hover-color);
+    border-radius: 2px;
+    width: 100%;
+}
+
+.qty span {
+    background-color: var(--main-color);
+    color: #ffff;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: medium;
+    text-align: center;
+    transition: 0.5s ease;
+}
+
+.qty span:hover {
+    background-color: var(--nav-hover-color);
+    color: var(--main-color);
+}
+
+.qty input {
+    width: 80px;
+    padding: 6px 12px;
+}
+
+.items {
+    display: flex;
+}
+
+/* detail pages complete */
+.gototop {
+    width: 50px;
+    height: 50px;
+    background-color: var(--main-color);
+    border-radius: 50%;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.gototop a {
+    text-decoration: none;
+    font-size: large;
+    font-weight: bold;
+    color: var(--nav-hover-color);
+}
+
+.menu {
+    display: none;
+}
+
+/* completed */
+
+
+
+
+
+
+
+/* Media Query */
+
+
+
+@media screen and (max-width:768px) {
+    * {
+        background-size: contain;
+    }
+
+    /* for navbar */
+    .nav {
+        background-size: contain;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+
+    .nav-items {
+        display: none;
+    }
+
+    .icons {
+        display: none;
+    }
+
+    .logo {
+        display: block;
+    }
+
+    .menu {
+        display: block;
+        color: #ffff;
+        font-size: 25px;
+        font-weight: 900;
+        transform: rotate(90deg);
+    }
+
+
+    /* for footer content */
+    .footer {
+        flex-direction: column;
+
+    }
+
+    .signup {
+        flex-direction: column;
+    }
+
+    .input {
+        flex-direction: column;
+    }
+    .input button{
+        width: 100px;
+    }
+
+    .fonts {
+        justify-content: flex-start;
+    }
+
+    .hero {
+        background-size: contain;
+        background-repeat: no-repeat;
+    }
+
+    /* for about page */
+
+    .cam-img {
+        display: none;
+    }
+
+    .para {
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* for dp */
+    .parentofdp {
+        flex-direction: column;
+        height: max-content;
+    }
+
+    .imgside {
+        width: 100%;
+    }
+
+    .detailside {
+        width: 100%;
+        height: max-content;
+    }
+
+    /* for contact page */
+    .parentofcontact {
+        flex-direction: column;
+        height: max-content;
+    }
+
+    .leftside {
+        width: 100%;
+    }
+
+    .rightside {
+        width: 100%;
+    }
+
+    /* completed */
+}
